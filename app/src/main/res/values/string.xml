@@ -1,1 +1,5 @@
+<resources>
+    <string name="app_name">Custom Recents</string>
+    <string name="service_desc">Mendeteksi layar Recent Apps lalu menampilkan tampilan kustom.</string>
+</resources>
 
